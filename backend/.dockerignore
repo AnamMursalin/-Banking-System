@@ -1,0 +1,10 @@
+npm-debug.log
+dist
+*.md
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+coverage
+*.log
